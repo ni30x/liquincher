@@ -21,7 +21,7 @@ app-build-kotlinJVMTarget = "17"
 #liquid glass
 backdrop = "2.0.1"
 #Compose
-compose-bom = "2026.09.00"
+compose-bom = "2026.11.01"
 #WindowManager
 window = "1.3.0"
 [libraries]
